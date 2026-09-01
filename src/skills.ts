@@ -1,7 +1,7 @@
 export interface Skill {
   name: string;
-  category: 'frontend' | 'backend' | 'tools';
-  isSecondary?: boolean; // True pour les compétences secondaires / d'adaptation
+  category: 'frontend' | 'backend' | 'mobile' | 'tools';
+  isSecondary?: boolean;
   iconClass: string;
 }
 
@@ -25,12 +25,16 @@ export const skillsList: Skill[] = [
   { name: "Prisma", category: "backend", iconClass: "devicon-prisma-original colored" },
   { name: "MySQL", category: "backend", iconClass: "devicon-mysql-plain colored" },
 
+  // Mobile Principaux
+  { name: "Flutter", category: "mobile", iconClass: "devicon-flutter-plain colored" },
+  { name: "Dart", category: "mobile", iconClass: "devicon-dart-plain colored" },
+
   // Outils & Versioning (Affichés partout)
   { name: "Git", category: "tools", iconClass: "devicon-git-plain colored" },
   { name: "GitHub", category: "tools", iconClass: "devicon-github-original" }
 ];
 
-export function renderSkills(activeCategory: 'frontend' | 'backend' = 'frontend'): void {
+export function renderSkills(activeCategory: 'frontend' | 'backend' | 'mobile' = 'frontend'): void {
   const primaryContainer = document.getElementById('primary-skills-container');
   const secondaryContainer = document.getElementById('secondary-skills-container');
   const template = document.getElementById('skill-card-template') as HTMLTemplateElement | null;
@@ -66,17 +70,30 @@ export function renderSkills(activeCategory: 'frontend' | 'backend' = 'frontend'
 export function initSkillsToggle(): void {
   const btnFrontend = document.getElementById('btn-frontend');
   const btnBackend = document.getElementById('btn-backend');
+  const btnMobile = document.getElementById('btn-mobile');
+
+  const activeClass = "px-3.5 py-1.5 rounded-sm font-semibold text-xs btn-sm transition-all bg-primary text-primary-content";
+  const inactiveClass = "px-3.5 py-1.5 rounded-sm font-semibold text-xs btn-sm transition-all text-base-content/70 hover:text-base-content";
 
   btnFrontend?.addEventListener('click', () => {
-    btnFrontend.className = "px-4 py-1.5 rounded-sm font-semibold text-xs btn-sm transition-all bg-primary text-primary-content";
-    btnBackend?.setAttribute("class", "px-4 py-1.5 rounded-sm font-semibold text-xs btn-sm transition-all text-base-content/70 hover:text-base-content");
+    btnFrontend.className = activeClass;
+    if (btnBackend) btnBackend.className = inactiveClass;
+    if (btnMobile) btnMobile.className = inactiveClass;
     renderSkills('frontend');
   });
 
   btnBackend?.addEventListener('click', () => {
-    btnBackend.className = "px-4 py-1.5 rounded-sm font-semibold text-xs btn-sm transition-all bg-primary text-primary-content";
-    btnFrontend?.setAttribute("class", "px-4 py-1.5 rounded-sm font-semibold text-xs btn-sm transition-all text-base-content/70 hover:text-base-content");
+    btnBackend.className = activeClass;
+    if (btnFrontend) btnFrontend.className = inactiveClass;
+    if (btnMobile) btnMobile.className = inactiveClass;
     renderSkills('backend');
+  });
+
+  btnMobile?.addEventListener('click', () => {
+    btnMobile.className = activeClass;
+    if (btnFrontend) btnFrontend.className = inactiveClass;
+    if (btnBackend) btnBackend.className = inactiveClass;
+    renderSkills('mobile');
   });
 
   renderSkills('frontend');
