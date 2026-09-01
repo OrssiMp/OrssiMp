@@ -5,18 +5,15 @@
   <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
   <title>Portfolio - Orssi Mp</title>
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
-  <!-- CDN Devicon pour les icônes des technologies -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css"/>
 </head>
 <body class="bg-base-100 text-base-content antialiased">
 
-  <!-- Header compact -->
   <header class="top-0 left-0 z-50 fixed bg-base-100/80 backdrop-blur-md px-6 md:px-16 py-2 border-base-200 border-b w-full navbar">
     <div class="flex-1">
       <a class="font-serif-heading font-semibold text-base-content text-lg md:text-xl" href="#" data-i18n="brand">Orssi Mp.</a>
     </div>
 
-    <!-- Navigation & Contrôles -->
     <div class="flex items-center gap-3">
       <nav class="hidden md:flex items-center gap-6">
         <a class="text-base-content/70 hover:text-base-content transition-colors" href="#work" data-i18n="nav.work">Work</a>
@@ -25,19 +22,16 @@
         <a class="text-base-content/70 hover:text-base-content transition-colors" href="#contact" data-i18n="nav.contact">Contact</a>
       </nav>
 
-      <!-- Toggle Mode Sombre -->
       <button id="theme-toggle" class="btn btn-ghost btn-circle btn-sm" aria-label="Changer le thème">
         <span class="text-xl material-symbols-outlined" id="theme-icon">dark_mode</span>
       </button>
 
-      <!-- Sélecteur de Langue -->
       <button id="lang-toggle" class="btn btn-ghost btn-circle btn-sm" aria-label="Changer la langue">
         <span class="text-xl material-symbols-outlined">translate</span>
       </button>
 
       <a class="hidden md:inline-flex rounded-sm btn-outline btn btn-sm" href="#contact" data-i18n="nav.talk">Let's Talk</a>
 
-      <!-- Menu Mobile -->
       <div class="md:hidden dropdown dropdown-end">
         <button tabindex="0" role="button" class="btn btn-square btn-ghost btn-sm" aria-label="Menu">
           <span class="material-symbols-outlined">menu</span>
@@ -54,10 +48,8 @@
 
   <main class="pt-16">
     
-    <!-- Hero Section -->
     <section class="relative flex flex-col justify-center items-start min-h-[65vh] overflow-hidden">
       
-      <!-- Logo Vue.js Filigrane en Arrière-plan (Subtil & Transparent) -->
       <div class="top-1/2 right-0 z-0 absolute opacity-10 -translate-y-1/2 translate-x-1/4 pointer-events-none">
         <svg class="w-[500px] md:w-[700px] h-auto" viewBox="0 0 261.76 226.69" xmlns="http://www.w3.org/2000/svg">
           <path d="M161.096.001l-30.225 52.351L100.647.001H0l130.871 226.688L261.749.001z" fill="#41b883"/>
@@ -65,11 +57,9 @@
         </svg>
       </div>
 
-      <!-- Contenu du Hero -->
       <div class="z-20 relative mx-auto px-6 md:px-16 py-12 md:py-16 w-full max-w-7xl">
         <div class="items-center gap-10 md:gap-14 grid grid-cols-1 md:grid-cols-12">
           
-          <!-- Texte principal -->
           <div class="flex flex-col justify-center md:col-span-7">
             <h1 class="mb-4 font-serif-heading font-semibold text-base-content text-4xl md:text-6xl leading-tight" data-i18n="hero.title">
               Concevoir des expériences numériques d'exception.
@@ -85,21 +75,18 @@
             </div>
           </div>
 
-          <!-- Image de profil avec texte et badges -->
           <div class="flex justify-center md:justify-end md:col-span-5">
             <div class="bg-base-100/90 shadow-xl backdrop-blur-sm p-4 border border-base-200 rounded-sm w-full max-w-xs text-center">
               
               <div class="group relative shadow-md mb-4 rounded-sm w-full aspect-square cursor-pointer">
                 <img class="rounded-sm w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANFwckOIoZZop4Rr4ytO09qcudOK--A0RnR3KNkgxMPDIqhwzwVR-UaEE9GHQaLwxocLdLjNWVthhULC6c68jX24GJAjJQHa_xmNo-nKL8l-VhHqeE1ivM2RZBFlmQzlZxoNE-thjwxwUR1FCHJpGYiarh5GnBHeBH8MOU4eMjjI4WyKn9dVLAH1oA4Mlp5qwVv24X2oMbSeBflJ4JT82lObJVZBqEe0nE1CUtJximi6df7CIW7NhQ" alt="MPIERE Orssi Delviniche"/>
                 
-                <!-- Badge au Hover -->
                 <div class="z-10 absolute inset-0 flex justify-center items-center bg-black/60 opacity-0 group-hover:opacity-100 rounded-sm transition-opacity duration-300">
                   <span class="inline-flex items-center gap-2 bg-[#41b883] shadow-lg px-3 py-1.5 rounded-full font-bold text-white text-xs">
                     <i class="text-base devicon-vuejs-plain"></i> Vue Developer
                   </span>
                 </div>
 
-                <!-- Badge rond Vue.js fixe en bas à droite -->
                 <div class="right-2 bottom-2 z-20 absolute flex justify-center items-center bg-base-100 shadow-md p-1.5 border border-base-200 rounded-full w-9 h-9">
                   <i class="text-xl devicon-vuejs-plain colored"></i>
                 </div>
@@ -114,7 +101,6 @@
       </div>
     </section>
 
-    <!-- Projects Section -->
     <section class="mx-auto px-6 md:px-16 py-10 md:py-14 max-w-7xl" id="work">
       <h2 class="mb-8 font-serif-heading font-medium text-base-content text-2xl md:text-4xl" data-i18n="work.title">Projets Sélectionnés</h2>
       
@@ -136,7 +122,6 @@
       </template>
     </section>
 
-    <!-- Skills Section -->
     <section class="bg-base-200/50 py-12 md:py-16 border-base-200 border-y" id="skills">
       <div class="mx-auto px-6 md:px-16 max-w-7xl">
         
@@ -146,7 +131,6 @@
             <p class="mt-1 text-xs md:text-sm text-base-content/70">Les outils et technologies que j'utilise au quotidien</p>
           </div>
 
-          <!-- Toggle Frontend / Backend / Mobile -->
           <div class="flex bg-base-100 p-1 border border-base-300 rounded-sm">
             <button id="btn-frontend" class="bg-primary px-3.5 py-1.5 rounded-sm font-semibold text-primary-content text-xs transition-all btn-sm">Frontend</button>
             <button id="btn-backend" class="px-3.5 py-1.5 rounded-sm font-semibold text-xs text-base-content/70 hover:text-base-content transition-all btn-sm">Backend</button>
@@ -154,32 +138,35 @@
           </div>
         </div>
 
-        <!-- Section 1: Technologies Principales (Maîtrisées) -->
-        <div class="mb-10">
-          <h3 class="mb-4 font-bold text-primary text-xs uppercase tracking-wider">Technologies Principales</h3>
-          <div id="primary-skills-container" class="gap-4 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6"></div>
-        </div>
+       <!-- Section Skills : Grille ajustée (1 colonne sur mobile très petit, 2 sur mobile, 3 sur tablette, 4-5 sur écran large) -->
+<div class="mb-10">
+  <h3 class="mb-4 font-bold text-primary text-xs uppercase tracking-wider">Technologies Principales</h3>
+  <div id="primary-skills-container" class="gap-3 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5"></div>
+</div>
 
-        <!-- Section 2: Outils & Technologies Secondaires (Adaptables) -->
-        <div>
-          <h3 class="mb-4 font-bold text-xs text-base-content/60 uppercase tracking-wider">Technologies Secondaires & Adaptations</h3>
-          <div id="secondary-skills-container" class="gap-4 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6"></div>
-        </div>
+<div>
+  <h3 class="mb-4 font-bold text-xs text-base-content/60 uppercase tracking-wider">Technologies Secondaires & Adaptations</h3>
+  <div id="secondary-skills-container" class="gap-3 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5"></div>
+</div>
+
+<!-- Template avec contraintes de taille strictes et troncature de texte -->
+<template id="skill-card-template">
+  <div class="group flex justify-between items-center gap-2 bg-base-100 shadow-sm hover:shadow px-3 py-2.5 border border-base-200 hover:border-primary/50 rounded-sm min-w-0 transition-all">
+    <div class="flex items-center gap-2.5 min-w-0">
+      <!-- Icône avec taille fixe -->
+      <div class="flex justify-center items-center w-7 h-7 shrink-0 skill-icon-container"></div>
+      <!-- Nom de la compétence avec 'truncate' pour éviter les débordements de texte -->
+      <div class="min-w-0">
+        <h4 class="font-bold text-xs md:text-sm text-base-content truncate skill-name"></h4>
+        <span class="block text-[10px] text-base-content/60 truncate skill-type"></span>
       </div>
-
-      <!-- Template réutilisable pour les compétences -->
-      <template id="skill-card-template">
-        <div class="group flex items-center gap-3 bg-base-100 p-3.5 border border-base-200 hover:border-primary/50 rounded-sm transition-colors">
-          <i class="text-2xl group-hover:scale-110 transition-transform skill-icon"></i>
-          <div>
-            <h4 class="font-bold text-sm text-base-content skill-name"></h4>
-            <span class="text-[10px] text-base-content/60 skill-type"></span>
-          </div>
-        </div>
-      </template>
+    </div>
+    <!-- Spin SVG avec taille fixe non-réductible -->
+    <div class="skill-spin shrink-0"></div>
+  </div>
+</template>
     </section>
 
-    <!-- About Section -->
     <section class="mx-auto px-6 md:px-16 py-10 md:py-14 max-w-7xl" id="about">
       <div class="items-center gap-8 grid grid-cols-1 md:grid-cols-12">
         <div class="md:col-span-5">
@@ -204,20 +191,18 @@
       </div>
     </section>
 
-    <!-- Contact Section -->
     <section class="flex flex-col justify-center items-center bg-base-200 px-6 md:px-16 py-12 border-base-300 border-t text-center" id="contact">
       <h2 class="mb-4 font-serif-heading font-semibold text-base-content text-2xl md:text-4xl" data-i18n="contact.title">Travaillons ensemble.</h2>
       <p class="mb-6 max-w-lg text-sm text-base-content/70 md:text-base" data-i18n="contact.subtitle">
         Vous avez un projet ambitieux en tête ? Discutons de la manière dont nous pouvons collaborer pour créer quelque chose d'exceptionnel.
       </p>
-      <a class="flex items-center gap-2 px-5 py-2 rounded-sm btn-outline h-auto font-normal text-sm btn" href="mailto:orssmpier5@gmail.com">
+      <a class="flex items-center gap-2 px-5 py-2 rounded-sm btn-outline h-auto font-normal text-sm btn" href="mailto:orssimpiere5@gmail.com">
         orssimpiere5@gmail.com
         <span class="text-xs material-symbols-outlined">arrow_forward</span>
       </a>
     </section>
   </main>
 
-  <!-- Footer -->
   <footer class="flex md:flex-row flex-col justify-between items-center gap-4 mx-auto px-6 md:px-16 py-4 border-base-300 border-t max-w-7xl footer">
     <div class="font-serif-heading font-semibold text-base-content text-lg" data-i18n="brand">
       Orssi Mp.
