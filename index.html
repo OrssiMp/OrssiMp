@@ -5,47 +5,42 @@
   <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
   <title>Portfolio - Orssi Mp</title>
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css"/>
 </head>
 <body class="bg-base-100 text-base-content antialiased">
 
-  <!-- Header compact -->
   <header class="top-0 left-0 z-50 fixed bg-base-100/80 backdrop-blur-md px-6 md:px-16 py-2 border-base-200 border-b w-full navbar">
     <div class="flex-1">
       <a class="font-serif-heading font-semibold text-base-content text-lg md:text-xl" href="#" data-i18n="brand">Orssi Mp.</a>
     </div>
 
-    <!-- Navigation & Contrôles -->
     <div class="flex items-center gap-3">
       <nav class="hidden md:flex items-center gap-6">
-        <a class="after:-bottom-1 after:left-1/2 after:absolute relative after:bg-primary after:rounded-full after:w-1.5 after:h-1.5 font-bold text-base-content after:content-[''] after:-translate-x-1/2" href="#work" data-i18n="nav.work">Work</a>
+        <a class="text-base-content/70 hover:text-base-content transition-colors" href="#work" data-i18n="nav.work">Work</a>
+        <a class="text-base-content/70 hover:text-base-content transition-colors" href="#skills" data-i18n="nav.skills">Compétences</a>
         <a class="text-base-content/70 hover:text-base-content transition-colors" href="#about" data-i18n="nav.about">About</a>
         <a class="text-base-content/70 hover:text-base-content transition-colors" href="#contact" data-i18n="nav.contact">Contact</a>
       </nav>
 
-      <!-- Toggle Mode Sombre -->
       <button id="theme-toggle" class="btn btn-ghost btn-circle btn-sm" aria-label="Changer le thème">
         <span class="text-xl material-symbols-outlined" id="theme-icon">dark_mode</span>
       </button>
 
-      <!-- Sélecteur de Langue -->
       <button id="lang-toggle" class="btn btn-ghost btn-circle btn-sm" aria-label="Changer la langue">
         <span class="text-xl material-symbols-outlined">translate</span>
       </button>
 
-      <a class="hidden md:inline-flex rounded-none btn-outline btn btn-sm" href="#contact" data-i18n="nav.talk">Let's Talk</a>
+      <a class="hidden md:inline-flex rounded-sm btn-outline btn btn-sm" href="#contact" data-i18n="nav.talk">Let's Talk</a>
 
-      <!-- Menu Mobile -->
       <div class="md:hidden dropdown dropdown-end">
         <button tabindex="0" role="button" class="btn btn-square btn-ghost btn-sm" aria-label="Menu">
           <span class="material-symbols-outlined">menu</span>
         </button>
-        <ul tabindex="0" class="z-[1] gap-2 bg-base-100 shadow-lg mt-2 p-3 border border-base-200 rounded-none w-48 dropdown-content menu">
+        <ul tabindex="0" class="z-[1] gap-2 bg-base-100 shadow-lg mt-2 p-3 border border-base-200 rounded-sm w-48 dropdown-content menu">
           <li><a class="font-bold text-base-content" href="#work" data-i18n="nav.work">Work</a></li>
+          <li><a class="text-base-content/70 hover:text-base-content" href="#skills">Compétences</a></li>
           <li><a class="text-base-content/70 hover:text-base-content" href="#about" data-i18n="nav.about">About</a></li>
           <li><a class="text-base-content/70 hover:text-base-content" href="#contact" data-i18n="nav.contact">Contact</a></li>
-          <li class="mt-2">
-            <a class="rounded-none text-primary-content text-center btn btn-primary btn-sm" href="#contact" data-i18n="nav.talk">Let's Talk</a>
-          </li>
         </ul>
       </div>
     </div>
@@ -53,10 +48,7 @@
 
   <main class="pt-16">
     
-    <!-- Hero Section -->
     <section class="relative flex flex-col justify-center items-start min-h-[65vh] overflow-hidden">
-      
-      <!-- Logo Vue.js Filigrane en Arrière-plan (Subtil & Transparent) -->
       <div class="top-1/2 right-0 z-0 absolute opacity-10 -translate-y-1/2 translate-x-1/4 pointer-events-none">
         <svg class="w-[500px] md:w-[700px] h-auto" viewBox="0 0 261.76 226.69" xmlns="http://www.w3.org/2000/svg">
           <path d="M161.096.001l-30.225 52.351L100.647.001H0l130.871 226.688L261.749.001z" fill="#41b883"/>
@@ -64,37 +56,37 @@
         </svg>
       </div>
 
-      <!-- Contenu du Hero -->
       <div class="z-20 relative mx-auto px-6 md:px-16 py-12 md:py-16 w-full max-w-7xl">
         <div class="items-center gap-10 md:gap-14 grid grid-cols-1 md:grid-cols-12">
           
-          <!-- Texte principal + Profil -->
-          <div class="flex flex-col justify-center md:col-span-8">
+          <div class="flex flex-col justify-center md:col-span-7">
             <h1 class="mb-4 font-serif-heading font-semibold text-base-content text-4xl md:text-6xl leading-tight" data-i18n="hero.title">
               Concevoir des expériences numériques d'exception.
             </h1>
-            <p class="mb-6 max-w-2xl text-base-content/80 text-lg md:text-xl leading-relaxed" data-i18n="hero.subtitle">
+            <p class="mb-8 max-w-2xl text-base-content/80 text-lg md:text-xl leading-relaxed" data-i18n="hero.subtitle">
               Direction artistique, design d'interface et expériences interactives conçues avec précision pour des marques ambitieuses cherchant l'élégance et la clarté.
             </p>
-
-            <!-- Nom complet et Titre -->
-            <div class="mb-8 pt-4 border-base-200 border-t">
-              <h2 class="font-bold text-base-content text-xl md:text-2xl">MPIERE Orssi Delviniche</h2>
-              <p class="font-medium text-primary text-sm md:text-base">Développeur web full-stack et mobile</p>
-            </div>
-
             <div>
-              <a class="inline-flex items-center gap-2 px-6 py-2.5 rounded-none text-base btn btn-neutral btn-md" href="#work">
+              <a class="inline-flex items-center gap-2 px-6 py-2.5 rounded-sm text-base btn btn-neutral btn-md" href="#work">
                 <span data-i18n="hero.cta">Voir mon travail</span>
                 <span class="text-lg material-symbols-outlined">arrow_downward</span>
               </a>
             </div>
           </div>
 
-          <!-- Image de profil à côté du texte -->
-          <div class="flex justify-center md:justify-end md:col-span-4">
-            <div class="relative shadow-2xl border-2 border-base-200 rounded-none w-48 md:w-64 aspect-square overflow-hidden">
-              <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANFwckOIoZZop4Rr4ytO09qcudOK--A0RnR3KNkgxMPDIqhwzwVR-UaEE9GHQaLwxocLdLjNWVthhULC6c68jX24GJAjJQHa_xmNo-nKL8l-VhHqeE1ivM2RZBFlmQzlZxoNE-thjwxwUR1FCHJpGYiarh5GnBHeBH8MOU4eMjjI4WyKn9dVLAH1oA4Mlp5qwVv24X2oMbSeBflJ4JT82lObJVZBqEe0nE1CUtJximi6df7CIW7NhQ" alt="MPIERE Orssi Delviniche"/>
+          <div class="flex justify-center md:justify-end md:col-span-5">
+            <div class="bg-base-100/90 shadow-xl backdrop-blur-sm p-4 border border-base-200 rounded-sm w-full max-w-xs text-center">
+              <div class="group relative shadow-md mb-4 rounded-sm w-full aspect-square overflow-hidden cursor-pointer">
+                <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANFwckOIoZZop4Rr4ytO09qcudOK--A0RnR3KNkgxMPDIqhwzwVR-UaEE9GHQaLwxocLdLjNWVthhULC6c68jX24GJAjJQHa_xmNo-nKL8l-VhHqeE1ivM2RZBFlmQzlZxoNE-thjwxwUR1FCHJpGYiarh5GnBHeBH8MOU4eMjjI4WyKn9dVLAH1oA4Mlp5qwVv24X2oMbSeBflJ4JT82lObJVZBqEe0nE1CUtJximi6df7CIW7NhQ" alt="MPIERE Orssi Delviniche"/>
+                
+                <div class="absolute inset-0 flex justify-center items-center bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                  <span class="inline-flex items-center gap-2 bg-[#41b883] shadow-lg px-3 py-1.5 rounded-full font-bold text-white text-xs">
+                    <i class="text-base devicon-vuejs-plain"></i> Vue Developer
+                  </span>
+                </div>
+              </div>
+              <h2 class="font-bold text-base-content text-lg md:text-xl leading-snug">MPIERE Orssi Delviniche</h2>
+              <p class="mt-1 font-medium text-primary text-xs md:text-sm">Développeur web full-stack et mobile</p>
             </div>
           </div>
 
@@ -102,33 +94,67 @@
       </div>
     </section>
 
-    <!-- Projects Section -->
     <section class="mx-auto px-6 md:px-16 py-10 md:py-14 max-w-7xl" id="work">
       <h2 class="mb-8 font-serif-heading font-medium text-base-content text-2xl md:text-4xl" data-i18n="work.title">Projets Sélectionnés</h2>
-      
       <div id="projects-container" class="gap-8 md:gap-12 grid grid-cols-1 md:grid-cols-2"></div>
 
       <template id="project-template">
         <article class="group cursor-pointer">
-          <div class="bg-base-100 shadow-xl mb-3 rounded-none overflow-hidden transition-transform hover:-translate-y-1 duration-300 card">
+          <div class="bg-base-100 shadow-xl mb-3 rounded-sm overflow-hidden transition-transform hover:-translate-y-1 duration-300 card">
             <figure>
               <img class="w-full object-cover aspect-[4/3] project-img" src="" alt=""/>
             </figure>
           </div>
           <div class="flex justify-between items-baseline">
             <h3 class="font-serif-heading font-medium group-hover:text-primary text-base-content text-lg transition-colors duration-300 project-title"></h3>
-            <span class="rounded-none badge-outline text-[10px] uppercase tracking-widest project-category badge"></span>
+            <span class="rounded-sm badge-outline text-[10px] uppercase tracking-widest project-category badge"></span>
           </div>
           <p class="mt-1 text-xs text-base-content/70 project-description"></p>
         </article>
       </template>
     </section>
 
-    <!-- About Section -->
+    <section class="bg-base-200/50 py-12 md:py-16 border-base-200 border-y" id="skills">
+      <div class="mx-auto px-6 md:px-16 max-w-7xl">
+        
+        <div class="flex md:flex-row flex-col justify-between items-start md:items-center gap-4 mb-10">
+          <div>
+            <h2 class="font-serif-heading font-medium text-base-content text-2xl md:text-4xl">Compétences & Stack</h2>
+            <p class="mt-1 text-xs md:text-sm text-base-content/70">Les outils et technologies que j'utilise au quotidien</p>
+          </div>
+
+          <div class="flex bg-base-100 p-1 border border-base-300 rounded-sm">
+            <button id="btn-frontend" class="bg-primary px-4 py-1.5 rounded-sm font-semibold text-primary-content text-xs transition-all btn-sm">Frontend</button>
+            <button id="btn-backend" class="px-4 py-1.5 rounded-sm font-semibold text-xs text-base-content/70 hover:text-base-content transition-all btn-sm">Backend</button>
+          </div>
+        </div>
+
+        <div class="mb-10">
+          <h3 class="mb-4 font-bold text-primary text-xs uppercase tracking-wider">Technologies Principales</h3>
+          <div id="primary-skills-container" class="gap-4 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6"></div>
+        </div>
+
+        <div>
+          <h3 class="mb-4 font-bold text-xs text-base-content/60 uppercase tracking-wider">Technologies Secondaires & Adaptations</h3>
+          <div id="secondary-skills-container" class="gap-4 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6"></div>
+        </div>
+      </div>
+
+      <template id="skill-card-template">
+        <div class="group flex items-center gap-3 bg-base-100 p-3.5 border border-base-200 hover:border-primary/50 rounded-sm transition-colors">
+          <i class="text-2xl group-hover:scale-110 transition-transform skill-icon"></i>
+          <div>
+            <h4 class="font-bold text-sm text-base-content skill-name"></h4>
+            <span class="text-[10px] text-base-content/60 skill-type"></span>
+          </div>
+        </div>
+      </template>
+    </section>
+
     <section class="mx-auto px-6 md:px-16 py-10 md:py-14 max-w-7xl" id="about">
       <div class="items-center gap-8 grid grid-cols-1 md:grid-cols-12">
         <div class="md:col-span-5">
-          <div class="bg-base-100 shadow-xl aspect-[3/4] overflow-hidden">
+          <div class="bg-base-100 shadow-xl rounded-sm aspect-[3/4] overflow-hidden">
             <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANFwckOIoZZop4Rr4ytO09qcudOK--A0RnR3KNkgxMPDIqhwzwVR-UaEE9GHQaLwxocLdLjNWVthhULC6c68jX24GJAjJQHa_xmNo-nKL8l-VhHqeE1ivM2RZBFlmQzlZxoNE-thjwxwUR1FCHJpGYiarh5GnBHeBH8MOU4eMjjI4WyKn9dVLAH1oA4Mlp5qwVv24X2oMbSeBflJ4JT82lObJVZBqEe0nE1CUtJximi6df7CIW7NhQ" alt="Portrait"/>
           </div>
         </div>
@@ -141,21 +167,20 @@
             J'accompagne des marques et des startups innovantes pour traduire leur vision en expériences numériques mémorables et performantes.
           </p>
           <div class="flex flex-wrap gap-2" id="about-tags">
-            <span class="p-2 rounded-none text-[10px] uppercase badge badge-neutral">Vue.js / Nuxt</span>
-            <span class="p-2 rounded-none text-[10px] uppercase badge badge-neutral">Full-Stack</span>
-            <span class="p-2 rounded-none text-[10px] uppercase badge badge-neutral">Mobile</span>
+            <span class="p-2 rounded-sm text-[10px] uppercase badge badge-neutral">Vue.js / Nuxt</span>
+            <span class="p-2 rounded-sm text-[10px] uppercase badge badge-neutral">Full-Stack</span>
+            <span class="p-2 rounded-sm text-[10px] uppercase badge badge-neutral">Mobile</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Contact Section -->
     <section class="flex flex-col justify-center items-center bg-base-200 px-6 md:px-16 py-12 border-base-300 border-t text-center" id="contact">
       <h2 class="mb-4 font-serif-heading font-semibold text-base-content text-2xl md:text-4xl" data-i18n="contact.title">Travaillons ensemble.</h2>
       <p class="mb-6 max-w-lg text-sm text-base-content/70 md:text-base" data-i18n="contact.subtitle">
         Vous avez un projet ambitieux en tête ? Discutons de la manière dont nous pouvons collaborer pour créer quelque chose d'exceptionnel.
       </p>
-      <a class="flex items-center gap-2 px-5 py-2 rounded-none btn-outline h-auto font-normal text-sm btn" href="mailto:orssmpier5@gmail.com">
+      <a class="flex items-center gap-2 px-5 py-2 rounded-sm btn-outline h-auto font-normal text-sm btn" href="mailto:orssmpier5@gmail.com">
         orssmpier5@gmail.com
         <span class="text-xs material-symbols-outlined">arrow_forward</span>
       </a>

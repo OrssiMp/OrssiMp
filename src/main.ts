@@ -1,3 +1,4 @@
+import { initSkillsToggle } from "./skills";
 import "./style.css";
 import "./style.css";
 import { renderProjects } from "./projects";
@@ -109,8 +110,13 @@ function initI18n() {
   updateLanguage(currentLang);
 }
 
+
+
+// ... vos fonctions d'initialisation de thème et de langue existantes ...
+
 document.addEventListener('DOMContentLoaded', () => {
   initTheme();
   initI18n();
   renderProjects();
+  initSkillsToggle(); // Initialisation des compétences
 });
