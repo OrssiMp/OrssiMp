@@ -4,7 +4,7 @@ export interface Skill {
   percentage: number;
   isSecondary?: boolean;
   iconClass?: string;
-  svgIcon?: string; // Option SVG direct pour Prisma
+  svgIcon?: string;
   combinedIcons?: string[];
 }
 
@@ -32,15 +32,12 @@ export const skillsList: Skill[] = [
   { name: "Laravel", category: "backend", percentage: 68, iconClass: "devicon-laravel-plain colored" },
   { name: "NestJS", category: "backend", percentage: 58, iconClass: "devicon-nestjs-plain colored" },
   { name: "Express", category: "backend", percentage: 65, iconClass: "devicon-express-original" },
-  
-  // Prisma avec SVG officiel inline pour garantir l'affichage
   { 
     name: "Prisma", 
     category: "backend", 
     percentage: 62, 
     svgIcon: `<svg class="w-6 h-6 transition-transform group-hover:scale-110" viewBox="0 0 24 24" fill="currentColor"><path d="M20.25 18.084l-7.5-15.75a.75.75 0 00-1.35 0l-7.5 15.75a.75.75 0 00.273.953l7.5 4.5a.75.75 0 00.754 0l7.5-4.5a.75.75 0 00.323-.953zM12 21.082l-6.035-3.621 5.492-11.533 5.492 11.533L12 21.082z"/></svg>`
   },
-  
   { name: "MySQL", category: "backend", percentage: 65, iconClass: "devicon-mysql-plain colored" },
 
   // Mobile Principaux
@@ -60,27 +57,8 @@ export function createSpinSVG(percentage: number): string {
   return `
     <div class="relative flex items-center justify-center w-9 h-9 shrink-0">
       <svg class="w-full h-full -rotate-90 transform overflow-visible" viewBox="0 0 36 36">
-        <circle
-          cx="18"
-          cy="18"
-          r="${radius}"
-          class="text-base-300"
-          stroke-width="3"
-          stroke="currentColor"
-          fill="transparent"
-        />
-        <circle
-          cx="18"
-          cy="18"
-          r="${radius}"
-          class="text-primary transition-all duration-1000 ease-out"
-          stroke-width="3"
-          stroke-dasharray="${circumference}"
-          stroke-dashoffset="${strokeDashoffset}"
-          stroke-linecap="round"
-          stroke="currentColor"
-          fill="transparent"
-        />
+        <circle cx="18" cy="18" r="${radius}" class="text-base-300" stroke-width="3" stroke="currentColor" fill="transparent"/>
+        <circle cx="18" cy="18" r="${radius}" class="text-primary transition-all duration-1000 ease-out" stroke-width="3" stroke-dasharray="${circumference}" stroke-dashoffset="${strokeDashoffset}" stroke-linecap="round" stroke="currentColor" fill="transparent"/>
       </svg>
       <span class="absolute text-[8.5px] font-bold text-base-content">${percentage}%</span>
     </div>
@@ -118,7 +96,7 @@ export function renderSkills(activeCategory: 'frontend' | 'backend' | 'mobile' =
           </div>
         `;
       } else if (skill.svgIcon) {
-        iconContainer.innerHTML = skill.svgIcon; // Rendu direct du SVG
+        iconContainer.innerHTML = skill.svgIcon;
       } else if (skill.iconClass) {
         iconContainer.innerHTML = `<i class="${skill.iconClass} text-2xl transition-transform group-hover:scale-110"></i>`;
       }
