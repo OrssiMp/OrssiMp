@@ -2,8 +2,8 @@ import type { PortfolioStoreData, SkillDomain } from "../../types/portfolio.ts";
 import { escapeHtml } from "../../utils/dom.ts";
 import { getUiIcon } from "../ui/icons.ts";
 
-export const ADMIN_ROUTE_SEGMENT = "/t_req/me";
-export const ADMIN_PASSCODE = "my@dmin";
+export const ADMIN_ROUTE_SEGMENT = import.meta.env.KFK_URL
+export const ADMIN_PASSCODE = import.meta.env.KFK_PASSPORT;
 const SESSION_KEY = "orssimp-admin-unlocked";
 
 export function isAdminRoute(): boolean {
