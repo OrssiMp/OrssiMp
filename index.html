@@ -1,231 +1,106 @@
 <!DOCTYPE html>
-<html lang="fr" data-theme="dark">
+<html lang="fr" data-theme="light">
 <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-  <title>Portfolio - Orssi Mp</title>
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css"/>
-  <script type="module" crossorigin src="/OrssiMp/assets/index-hu4nv1PO.js"></script>
-  <link rel="stylesheet" crossorigin href="/OrssiMp/assets/index-BDLZ82qB.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MPIERE Orssi Delviniche — Développeur Web Junior Full-Stack &amp; Mobile | MPC HubDevs</title>
+  <meta name="description" content="Portfolio de MPIERE Orssi Delviniche (OrssiMp), développeur Web junior Full-Stack et Mobile à MPC HubDevs et formateur en informatique. Projets, parcours, compétences et contact." />
+  <meta name="author" content="MPIERE Orssi Delviniche" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#41b883" />
+
+  <link rel="canonical" href="https://orssimp.github.io/OrssiMp/" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:site_name" content="Orssi Mp." />
+  <meta property="og:title" content="MPIERE Orssi Delviniche — Développeur Web Junior Full-Stack &amp; Mobile | MPC HubDevs" />
+  <meta property="og:description" content="Développeur Web junior Full-Stack et Mobile à MPC HubDevs, formateur en informatique. Conception et développement d'applications structurées et accessibles." />
+  <meta property="og:url" content="https://orssimp.github.io/OrssiMp/" />
+  <meta property="og:image" content="https://orssimp.github.io/OrssiMp/orssimp.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="MPIERE Orssi Delviniche — Développeur Web Junior Full-Stack &amp; Mobile" />
+  <meta name="twitter:description" content="Portfolio de OrssiMp — développement Web Full-Stack, Mobile à MPC HubDevs et pédagogie en informatique." />
+  <meta name="twitter:image" content="https://orssimp.github.io/OrssiMp/orssimp.jpg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Données structurées Schema.org -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://orssimp.github.io/OrssiMp/#website",
+          "url": "https://orssimp.github.io/OrssiMp/",
+          "name": "Orssi Mp. — Portfolio",
+          "inLanguage": ["fr", "en"],
+          "publisher": { "@id": "https://orssimp.github.io/OrssiMp/#person" }
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://orssimp.github.io/OrssiMp/#profilepage",
+          "url": "https://orssimp.github.io/OrssiMp/",
+          "name": "MPIERE Orssi Delviniche — Développeur Web Junior Full-Stack et Mobile",
+          "isPartOf": { "@id": "https://orssimp.github.io/OrssiMp/#website" },
+          "mainEntity": { "@id": "https://orssimp.github.io/OrssiMp/#person" }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://orssimp.github.io/OrssiMp/#person",
+          "name": "MPIERE Orssi Delviniche",
+          "alternateName": "OrssiMp",
+          "jobTitle": "Développeur Web Junior Full-Stack et Mobile | Formateur en informatique",
+          "worksFor": {
+            "@type": "Organization",
+            "name": "MPC HubDevs"
+          },
+          "url": "https://orssimp.github.io/OrssiMp/",
+          "image": "https://orssimp.github.io/OrssiMp/orssimp.jpg",
+          "email": "mailto:orssimpiere5@gmail.com",
+          "telephone": "+242067627016",
+          "sameAs": [
+            "https://github.com/OrssiMp",
+            "https://cg.linkedin.com/in/orssi-mpiere"
+          ]
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Museum",
+          "applicationCategory": "WebApplication",
+          "description": "Plateforme numérique consacrée à la découverte, à l'exploration et au partage de l'art.",
+          "url": "https://ronaldornathan.github.io/museum/#/",
+          "author": { "@id": "https://orssimp.github.io/OrssiMp/#person" }
+        }
+      ]
+    }
+  </script>
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('orssimp-theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.setAttribute('data-theme', saved || (prefersDark ? 'dark' : 'light'));
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+  <script type="module" crossorigin src="/OrssiMp/assets/index-mwN0nfBE.js"></script>
+  <link rel="stylesheet" crossorigin href="/OrssiMp/assets/index-Bi4bMJev.css">
 </head>
-<body class="bg-base-100 text-base-content antialiased">
-
-  <header class="top-0 left-0 z-50 fixed bg-base-100/80 backdrop-blur-md px-6 md:px-16 py-2 border-base-200 border-b w-full navbar">
-    <div class="flex-1">
-      <a class="font-serif-heading font-semibold text-base-content text-lg md:text-xl" href="#" data-i18n="brand">Orssi Mp.</a>
-    </div>
-
-    <div class="flex items-center gap-3">
-      <nav class="hidden md:flex items-center gap-6">
-        <a class="text-base-content/70 hover:text-base-content transition-colors" href="#work" data-i18n="nav.work">Work</a>
-        <a class="text-base-content/70 hover:text-base-content transition-colors" href="#skills">Compétences</a>
-        <a class="text-base-content/70 hover:text-base-content transition-colors" href="#about" data-i18n="nav.about">About</a>
-        <a class="text-base-content/70 hover:text-base-content transition-colors" href="#contact" data-i18n="nav.contact">Contact</a>
-      </nav>
-
-      <button id="theme-toggle" class="btn btn-ghost btn-circle btn-sm" aria-label="Changer le thème">
-        <span class="text-xl material-symbols-outlined" id="theme-icon">dark_mode</span>
-      </button>
-
-      <button id="lang-toggle" class="btn btn-ghost btn-circle btn-sm" aria-label="Changer la langue">
-        <span class="text-xl material-symbols-outlined">translate</span>
-      </button>
-
-      <a href="#contact" class="hidden md:inline-flex rounded-sm btn-outline btn btn-sm" href="#contact" data-i18n="nav.talk">Let's Talk</a>
-
-      <div class="md:hidden dropdown dropdown-end">
-        <button tabindex="0" role="button" class="btn btn-square btn-ghost btn-sm" aria-label="Menu">
-          <span class="material-symbols-outlined">menu</span>
-        </button>
-        <ul tabindex="0" class="z-[1] gap-2 bg-base-100 shadow-lg mt-2 p-3 border border-base-200 rounded-sm w-48 dropdown-content menu">
-          <li><a class="font-bold text-base-content" href="#work" data-i18n="nav.work">Work</a></li>
-          <li><a class="text-base-content/70 hover:text-base-content" href="#skills">Compétences</a></li>
-          <li><a class="text-base-content/70 hover:text-base-content" href="#about" data-i18n="nav.about">About</a></li>
-          <li><a class="text-base-content/70 hover:text-base-content" href="#contact" data-i18n="nav.contact">Contact</a></li>
-        </ul>
-      </div>
-    </div>
-  </header>
-
-  <main class="pt-16">
-    
-    <section class="relative flex flex-col justify-center items-start min-h-[65vh] overflow-hidden">
-      
-      <div class="top-1/2 right-0 z-0 absolute opacity-10 -translate-y-1/2 translate-x-1/4 pointer-events-none">
-        <svg class="w-[500px] md:w-[700px] h-auto" viewBox="0 0 261.76 226.69" xmlns="http://www.w3.org/2000/svg">
-          <path d="M161.096.001l-30.225 52.351L100.647.001H0l130.871 226.688L261.749.001z" fill="#41b883"/>
-          <path d="M161.096.001l-30.225 52.351L100.647.001H52.346l78.525 136.01L209.398.001z" fill="#34495e"/>
-        </svg>
-      </div>
-
-      <div class="z-20 relative mx-auto px-6 md:px-16 py-12 md:py-16 w-full max-w-7xl">
-        <div class="items-center gap-10 md:gap-14 grid grid-cols-1 md:grid-cols-12">
-          
-          <div class="flex flex-col justify-center md:col-span-7">
-            <h1 class="mb-4 font-serif-heading font-semibold text-base-content text-4xl md:text-6xl leading-tight" data-i18n="hero.title">
-              Concevoir des expériences numériques d'exception.
-            </h1>
-            <p class="mb-8 max-w-2xl text-base-content/80 text-lg md:text-xl leading-relaxed" data-i18n="hero.subtitle">
-              Direction artistique, design d'interface et expériences interactives conçues avec précision pour des marques ambitieuses cherchant l'élégance et la clarté.
-            </p>
-            <div>
-              <a class="inline-flex items-center gap-2 px-6 py-2.5 rounded-sm text-base btn btn-neutral btn-md" href="#work">
-                <span data-i18n="hero.cta">Voir mon travail</span>
-                <span class="text-lg material-symbols-outlined">arrow_downward</span>
-              </a>
-            </div>
-          </div>
-
-          <div class="flex justify-center md:justify-end md:col-span-5">
-            <div class="bg-base-100/90 shadow-xl backdrop-blur-sm p-4 border border-base-200 rounded-sm w-full max-w-xs text-center">
-              
-              <div class="group relative shadow-md mb-4 rounded-sm w-full aspect-square cursor-pointer">
-                <img class="rounded-sm w-full h-full object-cover" data-id="orssiProfil" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANFwckOIoZZop4Rr4ytO09qcudOK--A0RnR3KNkgxMPDIqhwzwVR-UaEE9GHQaLwxocLdLjNWVthhULC6c68jX24GJAjJQHa_xmNo-nKL8l-VhHqeE1ivM2RZBFlmQzlZxoNE-thjwxwUR1FCHJpGYiarh5GnBHeBH8MOU4eMjjI4WyKn9dVLAH1oA4Mlp5qwVv24X2oMbSeBflJ4JT82lObJVZBqEe0nE1CUtJximi6df7CIW7NhQ" alt="MPIERE Orssi Delviniche"/>
-                
-                <div class="z-10 absolute inset-0 flex justify-center items-center bg-black/60 opacity-0 group-hover:opacity-100 rounded-sm transition-opacity duration-300">
-                  <span class="inline-flex items-center gap-2 bg-[#41b883] shadow-lg px-3 py-1.5 rounded-full font-bold text-white text-xs">
-                    <i class="text-base devicon-vuejs-plain"></i> Vue Developer
-                  </span>
-                </div>
-
-                <div class="right-2 bottom-2 z-20 absolute flex justify-center items-center bg-base-100 shadow-md p-1.5 border border-base-200 rounded-full w-9 h-9">
-                  <i class="text-xl devicon-vuejs-plain colored"></i>
-                </div>
-              </div>
-
-              <h2 class="font-bold text-base-content text-lg md:text-xl leading-snug">MPIERE Orssi Delviniche</h2>
-              <p class="mt-1 font-medium text-primary text-xs md:text-sm">Développeur web full-stack et mobile</p>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <section class="mx-auto px-6 md:px-16 py-10 md:py-14 max-w-7xl" id="work">
-      <!-- <a href="projets.html" class="self-end gap-1 px-3 text-primary flex mb-3">
-      Voir plus de projets
-      <span class="text-lg text-center material-symbols-outlined">arrow_forward</span>
-      </a> -->
-      <h2 class="mb-8 font-serif-heading font-medium text-base-content text-2xl md:text-4xl" data-i18n="work.title">Projets Sélectionnés</h2>
-      
-      <div id="projects-container" class="gap-8 md:gap-12 grid grid-cols-1 md:grid-cols-2"></div>
-
-      <template id="project-template">
-        <article class="group cursor-pointer">
-          <div class="bg-base-100 shadow-xl mb-3 rounded-sm overflow-hidden transition-transform hover:-translate-y-1 duration-300 card">
-            <figure>
-              <img class="w-full object-cover aspect-4/3 project-img" src="" alt=""/>
-            </figure>
-            <span class="absolute rounded-sm text-[10px] uppercase tracking-widest project-platform badge"></span>
-          </div>
-          <div class="flex justify-between items-baseline">
-            <h3 class="font-serif-heading font-medium group-hover:text-primary text-base-content text-lg transition-colors duration-300 project-title"></h3>
-            <span class="rounded-sm badge-outline text-[10px] uppercase tracking-widest project-category badge"></span>
-          </div>
-          <p class="mt-1 text-xs text-base-content/70 project-description"></p>
-        </article>
-      </template>
-    </section>
-
-    <section class="bg-base-200/50 py-12 md:py-16 border-base-200 border-y" id="skills">
-      <div class="mx-auto px-6 md:px-16 max-w-7xl">
-        
-        <div class="flex md:flex-row flex-col justify-between items-start md:items-center gap-4 mb-10">
-          <div>
-            <h2 class="font-serif-heading font-medium text-base-content text-2xl md:text-4xl">Compétences & Stack</h2>
-            <p class="mt-1 text-xs md:text-sm text-base-content/70">Les outils et technologies que j'utilise au quotidien</p>
-          </div>
-
-          <div class="flex bg-base-100 p-1 border border-base-300 rounded-sm">
-            <button id="btn-frontend" class="bg-primary px-3.5 py-1.5 rounded-sm font-semibold text-primary-content text-xs transition-all btn-sm">Frontend</button>
-            <button id="btn-backend" class="px-3.5 py-1.5 rounded-sm font-semibold text-xs text-base-content/70 hover:text-base-content transition-all btn-sm">Backend</button>
-            <button id="btn-mobile" class="px-3.5 py-1.5 rounded-sm font-semibold text-xs text-base-content/70 hover:text-base-content transition-all btn-sm">Mobile</button>
-          </div>
-        </div>
-
-       <!-- Section Skills : Grille ajustée (1 colonne sur mobile très petit, 2 sur mobile, 3 sur tablette, 4-5 sur écran large) -->
-<div class="mb-10">
-  <h3 class="mb-4 font-bold text-primary text-xs uppercase tracking-wider">Technologies Principales</h3>
-  <div id="primary-skills-container" class="gap-3 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5"></div>
-</div>
-
-<div>
-  <h3 class="mb-4 font-bold text-xs text-base-content/60 uppercase tracking-wider">Technologies Secondaires & Adaptations</h3>
-  <div id="secondary-skills-container" class="gap-3 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5"></div>
-</div>
-
-<!-- Template avec contraintes de taille strictes et troncature de texte -->
-<template id="skill-card-template">
-  <div class="group flex justify-between items-center gap-2 bg-base-100 shadow-sm hover:shadow px-3 py-2.5 border border-base-200 hover:border-primary/50 rounded-sm min-w-0 transition-all">
-    <div class="flex items-center gap-2.5 min-w-0">
-      <!-- Icône avec taille fixe -->
-      <div class="flex justify-center items-center w-7 h-7 shrink-0 skill-icon-container"></div>
-      <!-- Nom de la compétence avec 'truncate' pour éviter les débordements de texte -->
-      <div class="min-w-0">
-        <h4 class="font-bold text-xs md:text-sm text-base-content truncate skill-name"></h4>
-        <span class="block text-[10px] text-base-content/60 truncate skill-type"></span>
-      </div>
-    </div>
-    <!-- Spin SVG avec taille fixe non-réductible -->
-    <div class="skill-spin shrink-0"></div>
-  </div>
-</template>
-    </section>
-
-    <section class="mx-auto px-6 md:px-16 py-10 md:py-14 max-w-7xl" id="about">
-      <div class="items-center gap-8 grid grid-cols-1 md:grid-cols-12">
-        <div class="md:col-span-5">
-          <div class="bg-base-100 shadow-xl rounded-sm aspect-[3/4] overflow-hidden">
-            <img class="w-full h-full object-cover" data-id="orssiProfil" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANFwckOIoZZop4Rr4ytO09qcudOK--A0RnR3KNkgxMPDIqhwzwVR-UaEE9GHQaLwxocLdLjNWVthhULC6c68jX24GJAjJQHa_xmNo-nKL8l-VhHqeE1ivM2RZBFlmQzlZxoNE-thjwxwUR1FCHJpGYiarh5GnBHeBH8MOU4eMjjI4WyKn9dVLAH1oA4Mlp5qwVv24X2oMbSeBflJ4JT82lObJVZBqEe0nE1CUtJximi6df7CIW7NhQ" alt="Portrait"/>
-          </div>
-        </div>
-        <div class="flex flex-col justify-center md:col-span-6 md:col-start-7">
-          <h2 class="mb-4 font-serif-heading font-medium text-base-content text-2xl md:text-4xl" data-i18n="about.title">L'Art de la Clarté</h2>
-          <p class="mb-3 text-sm text-base-content/70 md:text-base" data-i18n="about.p1">
-            Je suis  développeur spécialisé dans la création d'interfaces épurées et d'identités visuelles fortes. Mon approche repose sur le minimalisme stratégique : enlever l'inutile pour laisser l'essentiel respirer.
-          </p>
-          <p class="mb-5 text-xs md:text-sm text-base-content/70" data-i18n="about.p2">
-            J'accompagne des marques et des startups innovantes pour traduire leur vision en expériences numériques mémorables et performantes.
-          </p>
-          <div class="flex flex-wrap gap-2" id="about-tags">
-            <span class="p-2 rounded-sm text-[10px] uppercase badge badge-neutral">Vue.js / Nuxt</span>
-            <span class="p-2 rounded-sm text-[10px] uppercase badge badge-neutral">Full-Stack</span>
-            <span class="p-2 rounded-sm text-[10px] uppercase badge badge-neutral">Mobile</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-<!-- Contact Section -->
-<section class="flex flex-col justify-center items-center bg-base-200 px-6 md:px-16 py-12 border-base-300 border-t text-center" id="contact">
-  <h2 class="mb-4 font-serif-heading font-semibold text-base-content text-2xl md:text-4xl" data-i18n="contact.title">
-    Travaillons ensemble.
-  </h2>
-  <p class="mb-6 max-w-lg text-sm text-base-content/70 md:text-base" data-i18n="contact.subtitle">
-    Vous avez un projet ambitieux en tête ? Discutons de la manière dont nous pouvons collaborer pour créer quelque chose d'exceptionnel.
-  </p>
-  <a class="flex items-center gap-2 px-5 py-2 rounded-sm btn-outline h-auto font-normal text-sm btn" href="mailto:orssimpiere5@gmail.com">
-    orssimpiere5@gmail.com
-    <span class="text-xs material-symbols-outlined">arrow_forward</span>
-  </a>
-</section>
-  </main>
-
-  <footer class="flex md:flex-row flex-col justify-between items-center gap-4 mx-auto px-6 md:px-16 py-4 border-base-300 border-t max-w-7xl footer">
-    <div class="font-serif-heading font-semibold text-base-content text-lg" data-i18n="brand">
-      Orssi Mp.
-    </div>
-    <div class="text-xs text-base-content/70" data-i18n="footer.rights">
-      © 2026 Orssi Mp. All rights reserved.
-    </div>
-    <div class="flex gap-6 text-xs">
-      <a class="text-base-content/70 hover:text-base-content link link-hover" href="#">GitHub</a>
-      <a class="text-base-content/70 hover:text-base-content link link-hover" href="#">LinkedIn</a>
-      <a class="text-base-content/70 hover:text-base-content link link-hover" href="#">Dribbble</a>
-    </div>
-  </footer>
-
+<body>
+  <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+  <div id="app"></div>
 </body>
 </html>
