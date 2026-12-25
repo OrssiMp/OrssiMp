@@ -4,10 +4,10 @@
   <meta charset="utf-8" />
   <title>Redirection — Orssi Mp.</title>
   <script>
-    // Redirection SPA GitHub Pages pour permettre /OrssiMp/t_req/me
+    var kfkUrl = import.meta.env.KFK_URL 
     var path = window.location.pathname;
-    if (path.indexOf('/t_req/me') !== -1) {
-      window.location.replace('/OrssiMp/#/t_req/me');
+    if (path.indexOf(kfkUrl) !== -1) {
+      window.location.replace(`/OrssiMp/#/${kfkUrl}`);
     } else {
       window.location.replace('/OrssiMp/');
     }
