@@ -1,0 +1,83 @@
+// Dictionnaire de traductions
+export const dictionary: Record<string, Record<string, any>> = {
+  fr: {
+    brand: "Orssi Mp.",
+    nav: { work: "Work", about: "About", contact: "Contact", talk: "Let's Talk" },
+    hero: {
+      title: "Concevoir des expériences numériques d'exception.",
+      subtitle: "Direction artistique, design d'interface et expériences interactives conçues avec précision pour des marques ambitieuses cherchant l'élégance et la clarté.",
+      cta: "Voir mon travail"
+    },
+    work: { title: "Projets Sélectionnés" },
+    about: {
+      title: "L'Art de la Clarté",
+      p1: "Je suis un designer & développeur spécialisé dans la création d'interfaces épurées et d'identités visuelles fortes. Mon approche repose sur le minimalisme stratégique : enlever l'inutile pour laisser l'essentiel respirer.",
+      p2: "J'accompagne des marques et des startups innovantes pour traduire leur vision en expériences numériques mémorables et performantes.",
+      tags: ["Vue.js / Nuxt", "Full-Stack", "Mobile"]
+    },
+    contact: {
+      title: "Travaillons ensemble.",
+      subtitle: "Vous avez un projet ambitieux en tête ? Discutons de la manière dont nous pouvons collaborer pour créer quelque chose d'exceptionnel."
+    },
+    footer: { rights: "© 2026 Orssi Mp. Tous droits réservés." }
+  },
+  en: {
+    brand: "Orssi Mp.",
+    nav: { work: "Work", about: "About", contact: "Contact", talk: "Let's Talk" },
+    hero: {
+      title: "Crafting exceptional digital experiences.",
+      subtitle: "Art direction, interface design, and interactive experiences engineered with precision for ambitious brands seeking elegance and clarity.",
+      cta: "View My Work"
+    },
+    work: { title: "Selected Work" },
+    about: {
+      title: "The Art of Clarity",
+      p1: "I am a designer & developer specializing in crafting clean interfaces and strong visual identities. My approach centers on strategic minimalism: removing the unnecessary to let the essential breathe.",
+      p2: "I help innovative startups and brands transform their vision into memorable and performant digital experiences.",
+      tags: ["Vue.js / Nuxt", "Full-Stack", "Mobile"]
+    },
+    contact: {
+      title: "Let's work together.",
+      subtitle: "Have an ambitious project in mind? Let's discuss how we can collaborate to create something extraordinary."
+    },
+    footer: { rights: "© 2026 Orssi Mp. All rights reserved." }
+  }
+};
+
+let currentLang = 'fr';
+
+function getValueByPath(obj: any, path: string): string | undefined {
+  return path.split('.').reduce((acc, part) => acc && acc[part], obj);
+}
+
+export function updateLanguage(lang: string): void {
+  currentLang = lang;
+  document.documentElement.lang = lang;
+  const t = dictionary[lang];
+
+  document.querySelectorAll('[data-i18n]').forEach((el) => {
+    const key = el.getAttribute('data-i18n');
+    if (key) {
+      const val = getValueByPath(t, key);
+      if (val) el.textContent = val;
+    }
+  });
+
+  const tagsContainer = document.getElementById('about-tags');
+  if (tagsContainer && t.about?.tags) {
+    tagsContainer.innerHTML = t.about.tags
+      .map((tag: string) => `<span class="p-2 rounded-sm text-[10px] uppercase badge badge-neutral">${tag}</span>`)
+      .join('');
+  }
+}
+
+export function initI18n(): void {
+  const langToggleBtn = document.getElementById('lang-toggle');
+
+  langToggleBtn?.addEventListener('click', () => {
+    const newLang = currentLang === 'fr' ? 'en' : 'fr';
+    updateLanguage(newLang);
+  });
+
+  updateLanguage(currentLang);
+}
