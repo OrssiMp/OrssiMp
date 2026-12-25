@@ -40,8 +40,8 @@ jobs:
       - name: Build site
         run: pnpm run build
         env:
-          VITE_PASSWORD: ${{secrets.VITE_PASSWORD}}
-          
+          PASSPORT: ${{secrets.PASSPORT}}
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
