@@ -1,4 +1,4 @@
-import type { Translations } from "./fr.ts";
+import type { Translations } from "./types.ts";
 
 export const en: Translations = {
   meta: {

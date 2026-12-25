@@ -1,4 +1,6 @@
-export const fr = {
+import type { Translations } from "./types";
+
+export const fr:Translations = {
   meta: {
     title: "MPIERE Orssi Delviniche — Développeur Web Junior Full-Stack & Mobile | MPC HubDevs",
     description:
@@ -144,6 +146,6 @@ export const fr = {
     tagline: "Développement Web Full-Stack, Mobile à MPC HubDevs & Pédagogie.",
     backToTop: "Haut de page",
   },
-} as const;
+};
 
-export type Translations = typeof fr;
+

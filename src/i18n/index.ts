@@ -1,6 +1,7 @@
 import type { Language } from "../types/portfolio.ts";
 import { en } from "./en.ts";
-import { fr, type Translations } from "./fr.ts";
+import { type Translations } from "./types";
+import { fr } from "./fr.ts";
 
 const LANG_STORAGE_KEY = "orssimp-lang";
 
