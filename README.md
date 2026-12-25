@@ -1,44 +1,51 @@
+# MPIERE Orssi Delviniche (OrssiMp)
 
-# 👨‍💻 MPIERE Orssi Delviniche (Orssi Mp.)
+Portfolio personnel de **MPIERE Orssi Delviniche** — **Développeur Web Junior Full-Stack et Mobile | Formateur en informatique**.
 
-> **Développeur Web Full-Stack & Mobile** | *Concevoir des expériences numériques d'exception.*
+Construit avec **Vite**, **TypeScript** et **Tailwind CSS v4**, avec une direction artistique minimaliste et géométrique inspirée de Vue.js (`#41b883` / `#35495e`).
 
-Bienvenue sur le profil d'Orssi Mp. Spécialisé dans le développement web full-stack et mobile, mon approche repose sur le **minimalisme stratégique** : éliminer le superflu pour concevoir des interfaces épurées, intuitives et performantes.
+## Architecture
 
----
+```text
+src/
+├── components/
+│   ├── layout/      # Header (navigation + menu mobile accessible) et Footer
+│   ├── sections/    # Hero, Projets, Compétences, Parcours, Formateur, À propos, Contact
+│   └── ui/          # Formes géométriques SVG (aria-hidden) et icônes SVG inline
+├── data/            # Source de vérité typée (profile, projects, skills, experience)
+├── i18n/            # Traductions FR/EN et gestionnaire de langue (avec mise à jour SEO)
+├── styles/          # Tokens CSS, thèmes clair/sombre, typographie éditoriale et grille
+├── types/           # Interfaces TypeScript explicites
+├── utils/           # Helpers DOM sécurisés (escapeHtml, base URL) et gestion du thème
+└── main.ts          # Point d'entrée minimal
+```
 
-## 👤 À propos
+## Ajouter un projet
 
-* **Nom complet :** MPIERE Orssi Delviniche
-* **Rôle :** Développeur Full-Stack & Mobile
-* **Spécialité :** Direction artistique, design d'interface (UI/UX) et développement d'expériences interactives sur mesure.
-* **Philosophie :** *L'Art de la Clarté* — Allier élégance, clarté et précision technique pour accompagner marques et startups innovantes.
+Ouvrir `src/data/projects.ts` et ajouter une entrée respectant l'interface `Project`. Si le tableau `projects` est vide, la section affiche automatiquement un état vide éditorial sans modifier les composants.
 
----
+## Configurer les liens et le contact
 
-## 🛠️ Stack Technique & Compétences
+Mettre à jour `src/data/profile.ts` (e-mail, GitHub, LinkedIn, URL canonique). Aucun formulaire factice n'est affiché tant qu'un véritable service d'envoi n'est pas configuré.
 
-### 🎯 Spécialités Principales
+## Scripts
 
-* **Frontend :** Vue.js, Nuxt.js, HTML5, CSS3/Tailwind CSS, TypeScript
-* **Architecture :** Applications Web Single-Page (SPA), Server-Side Rendering (SSR)
+```bash
+pnpm install
+pnpm dev
+pnpm build      # tsc && vite build
+pnpm preview
+```
 
-### 💻 Domaines d'Expertise
+## SEO et limites SPA
 
-* **Frontend** : Interfaces réactives, design épuré, intégration pixel-perfect.
-* **Backend** : Architecture d'API, logique métier et gestion de bases de données.
-* **Mobile** : Développement d'applications multiplateformes.
+Ce dépôt est une SPA Vite hébergée sur GitHub Pages (`base: '/OrssiMp/'`). Les métadonnées de la page principale, `robots.txt`, `sitemap.xml` et les données structurées Schema.org sont configurés dans `index.html` et `public/`.
 
----
+Si des pages de projets distinctes doivent être indexées individuellement à l'avenir, un pré-rendu statique au build (SSG léger, par exemple `vite-plugin-ssg` ou script de génération HTML) est recommandé sans nécessiter une migration immédiate vers Nuxt.
 
-## 📬 Contact & Liens
+## Licence
 
-Vous avez un projet ambitieux en tête ou souhaitez collaborer ? N'hésitez pas à me contacter !
+© 2026 MPIERE Orssi Delviniche (OrssiMp). Tous droits réservés.
 
-* 📧 **Email :** [orssimpiere5@gmail.com](mailto:orssimpiere5@gmail.com)
-* 🌐 **Portfolio :** [Orssi Mp.](#)
-* 💼 **Réseaux :** [GitHub](#) | [LinkedIn](#) 
 
----
-
-© 2026 Orssi Mp. Tous droits réservés.
+git remote add upstream https://github.comronaldornathan/OrssiMp.git

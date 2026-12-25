@@ -39,6 +39,9 @@ jobs:
 
       - name: Build site
         run: pnpm run build
+        env:
+          KFK_PASSPORT: ${{secrets.KPASSPORT}}
+          KFK_URL: ${{secrets.KURL}}
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
