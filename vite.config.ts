@@ -10,5 +10,6 @@ export default defineConfig({
             "@": "/src",
         },
     },
-    base: '/OrssiMp/'
+    base: '/OrssiMp/',
+    envPrefix:'KFK'
 })
